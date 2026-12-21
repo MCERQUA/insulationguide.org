@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/ui/Section";
-import { EMAIL, PHONE_DISPLAY, HQ_ADDRESS } from "@/lib/constants";
+import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -44,11 +44,7 @@ export default function PrivacyPage() {
             <h2 className="font-heading text-xl font-semibold text-foreground">Your Rights</h2>
             <p className="mt-3">
               You may request that we delete any information you&apos;ve submitted at any time by
-              contacting us at{" "}
-              <a href={`mailto:${EMAIL}`} className="text-primary underline underline-offset-2">
-                {EMAIL}
-              </a>{" "}
-              or {PHONE_DISPLAY}.
+              reaching us through our contact page.
             </p>
           </div>
           <div>

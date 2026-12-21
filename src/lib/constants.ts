@@ -1,6 +1,3 @@
-export const PHONE_DISPLAY = "844-967-5247";
-export const PHONE_TEL = "+18449675247";
-export const EMAIL = "josh@contractorschoiceagency.com";
 export const HQ_ADDRESS = "12220 E Riggs Rd, Chandler, AZ 85249";
 export const SITE_NAME = "InsulationGuide";
 export const SITE_URL = "https://insulationguide.org";

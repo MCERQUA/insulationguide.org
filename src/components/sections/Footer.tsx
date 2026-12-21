@@ -1,9 +1,6 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Layers } from "lucide-react";
+import { MapPin, Layers } from "lucide-react";
 import {
-  PHONE_DISPLAY,
-  PHONE_TEL,
-  EMAIL,
   HQ_ADDRESS,
   FOOTER_GUIDES,
   FOOTER_COMPANY,
@@ -77,22 +74,6 @@ export function Footer() {
               Contact
             </h3>
             <ul className="mt-4 space-y-3">
-              <li>
-                <a
-                  href={`tel:${PHONE_TEL}`}
-                  className="flex items-center gap-2 text-sm text-charcoal-foreground/80 hover:text-accent transition-colors cursor-pointer"
-                >
-                  <Phone className="h-4 w-4 shrink-0" /> {PHONE_DISPLAY}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${EMAIL}`}
-                  className="flex items-center gap-2 text-sm text-charcoal-foreground/80 hover:text-accent transition-colors cursor-pointer"
-                >
-                  <Mail className="h-4 w-4 shrink-0" /> {EMAIL}
-                </a>
-              </li>
               <li className="flex items-start gap-2 text-sm text-charcoal-foreground/80">
                 <MapPin className="h-4 w-4 shrink-0 mt-0.5" /> {HQ_ADDRESS}
               </li>

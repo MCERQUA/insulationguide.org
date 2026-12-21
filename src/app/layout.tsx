@@ -67,12 +67,9 @@ const organizationJsonLd = {
   parentOrganization: {
     "@type": "Organization",
     name: "Contractors Choice Agency",
-    url: "https://contractorschoiceagency.com",
   },
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+1-844-967-5247",
-    email: "josh@contractorschoiceagency.com",
     contactType: "customer service",
   },
   address: {

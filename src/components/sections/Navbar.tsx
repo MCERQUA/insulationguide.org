@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
-import { Phone, Menu, X, Layers } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_TEL, NAV_LINKS } from "@/lib/constants";
+import { Menu, X, Layers } from "lucide-react";
+import { NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -48,13 +48,6 @@ export function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-4">
-          <a
-            href={`tel:${PHONE_TEL}`}
-            className="flex items-center gap-1.5 text-sm font-semibold text-foreground hover:text-primary transition-colors cursor-pointer"
-          >
-            <Phone className="h-4 w-4" />
-            {PHONE_DISPLAY}
-          </a>
           <Link
             href="/get-matched"
             className="inline-flex items-center rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm hover:bg-primaryDark transition-colors cursor-pointer"
@@ -91,12 +84,6 @@ export function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={`tel:${PHONE_TEL}`}
-              className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm font-semibold text-foreground cursor-pointer"
-            >
-              <Phone className="h-4 w-4" /> {PHONE_DISPLAY}
-            </a>
             <Link
               href="/get-matched"
               onClick={() => setOpen(false)}

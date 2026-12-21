@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { ShieldCheck, Phone, Mail, MapPin, CheckCircle2 } from "lucide-react";
+import { ShieldCheck, MapPin, CheckCircle2 } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChildren";
 import { FAQAccordion } from "@/components/ui/FAQAccordion";
 import { LeadForm } from "@/components/forms/LeadForm";
-import { PHONE_DISPLAY, PHONE_TEL, EMAIL, HQ_ADDRESS } from "@/lib/constants";
+import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Get Matched with a Vetted, Insured Insulation Contractor",
@@ -129,15 +129,9 @@ export default function GetMatchedPage() {
       <Section band="charcoal" className="text-center">
         <FadeIn className="mx-auto max-w-xl">
           <h2 className="font-heading text-2xl font-semibold text-charcoal-foreground">
-            Prefer to talk it through first?
+            Questions before you get matched?
           </h2>
           <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-6 text-charcoal-foreground/90 text-sm">
-            <a href={`tel:${PHONE_TEL}`} className="flex items-center gap-2 hover:text-accent cursor-pointer">
-              <Phone className="h-4 w-4" /> {PHONE_DISPLAY}
-            </a>
-            <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 hover:text-accent cursor-pointer">
-              <Mail className="h-4 w-4" /> {EMAIL}
-            </a>
             <span className="flex items-center gap-2">
               <MapPin className="h-4 w-4" /> {HQ_ADDRESS}
             </span>

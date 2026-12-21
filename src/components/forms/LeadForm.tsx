@@ -160,7 +160,7 @@ export function LeadForm({ className }: { className?: string }) {
       </button>
       {status === "error" && (
         <p className="mt-3 text-sm text-destructive">
-          Something went wrong. Please call us at 844-967-5247 instead.
+          Something went wrong. Please try again in a moment.
         </p>
       )}
       <p className="mt-3 text-xs text-muted-foreground">

@@ -2,8 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Phone, Layers } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/constants";
+import { Mail, Layers } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export function StickyCTA() {
@@ -24,12 +23,12 @@ export function StickyCTA() {
       )}
     >
       <div className="grid grid-cols-2 gap-px bg-border shadow-[0_-2px_10px_rgba(0,0,0,0.08)]">
-        <a
-          href={`tel:${PHONE_TEL}`}
+        <Link
+          href="/contact"
           className="flex items-center justify-center gap-2 bg-card py-3.5 text-sm font-semibold text-foreground cursor-pointer"
         >
-          <Phone className="h-4 w-4" /> Call Now
-        </a>
+          <Mail className="h-4 w-4" /> Contact
+        </Link>
         <Link
           href="/get-matched"
           className="flex items-center justify-center gap-2 bg-primary py-3.5 text-sm font-semibold text-primary-foreground cursor-pointer"

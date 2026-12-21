@@ -40,7 +40,7 @@ export function Button({
     className
   );
 
-  if (external || href.startsWith("tel:") || href.startsWith("mailto:")) {
+  if (external) {
     return (
       <a href={href} className={classes}>
         {children}

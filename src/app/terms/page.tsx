@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/ui/Section";
-import { EMAIL, HQ_ADDRESS } from "@/lib/constants";
+import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
@@ -55,7 +55,7 @@ export default function TermsPage() {
           </div>
           <div>
             <h2 className="font-heading text-xl font-semibold text-foreground">Contact</h2>
-            <p className="mt-3">Questions about these terms: {EMAIL} — {HQ_ADDRESS}.</p>
+            <p className="mt-3">Questions about these terms: reach us through our contact page — {HQ_ADDRESS}.</p>
           </div>
         </div>
       </div>

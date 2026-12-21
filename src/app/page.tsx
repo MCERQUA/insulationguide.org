@@ -7,7 +7,6 @@ import {
   DollarSign,
   Wrench,
   ArrowRight,
-  Phone,
   ShieldCheck,
 } from "lucide-react";
 import { Section } from "@/components/ui/Section";
@@ -194,15 +193,6 @@ export default function HomePage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
               Get Matched
-            </Button>
-            <Button
-              href="tel:+18449675247"
-              size="lg"
-              variant="outline"
-              className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
-              icon={Phone}
-            >
-              Call 844-967-5247
             </Button>
           </div>
         </FadeIn>

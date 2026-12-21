@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { ContactForm } from "@/components/forms/ContactForm";
-import { PHONE_DISPLAY, PHONE_TEL, EMAIL, HQ_ADDRESS } from "@/lib/constants";
+import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Contact InsulationGuide",
   description:
-    "Reach the InsulationGuide team at Contractors Choice Agency — call, email, or send a message. Looking to hire a contractor instead? Get matched here.",
+    "Reach the InsulationGuide team at Contractors Choice Agency — send a message. Looking to hire a contractor instead? Get matched here.",
   alternates: { canonical: "/contact" },
 };
 
@@ -39,12 +39,6 @@ export default function ContactPage() {
             <div>
               <h2 className="font-heading text-lg font-semibold">Direct Contact</h2>
             </div>
-            <a href={`tel:${PHONE_TEL}`} className="flex items-center gap-3 hover:text-accent transition-colors cursor-pointer">
-              <Phone className="h-5 w-5 shrink-0 text-accent" /> {PHONE_DISPLAY}
-            </a>
-            <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 hover:text-accent transition-colors cursor-pointer">
-              <Mail className="h-5 w-5 shrink-0 text-accent" /> {EMAIL}
-            </a>
             <div className="flex items-start gap-3">
               <MapPin className="h-5 w-5 shrink-0 mt-0.5 text-accent" />
               <span>{HQ_ADDRESS}</span>
