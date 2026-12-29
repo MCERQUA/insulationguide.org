@@ -25,7 +25,7 @@ import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChi
 export const metadata: Metadata = {
   title: "Insulation Cost Guide 2026: Price Per Sq Ft, Whole-House Estimates & ROI",
   description:
-    "Real insulation cost ranges by material and project — attic, walls, crawl space, and whole-house — plus ROI, the federal tax credit, and what drives your quote.",
+    "Real insulation cost ranges by material and project — attic, walls, crawl space, and whole-house — plus ROI and what drives your quote.",
   alternates: { canonical: "/insulation-cost-and-roi" },
 };
 
@@ -60,7 +60,7 @@ const FAQS = [
   {
     question: "Is there a federal tax credit for insulation?",
     answer:
-      "Yes, generally — the federal Energy Efficient Home Improvement Credit (Section 25C) has allowed homeowners to claim a percentage of the cost of qualifying insulation materials, subject to an annual cap. Program details, percentages, and caps can change year to year, so check ENERGY STAR's current federal tax credit guidance or consult a tax professional before assuming a specific number applies to you.",
+      "Not for new projects. The federal Energy Efficient Home Improvement Credit (Section 25C) has ended. It does not apply to property placed in service after December 31, 2025.",
   },
   {
     question: "What's the payback period on new insulation?",
@@ -100,8 +100,7 @@ export default function InsulationCostAndRoiPage() {
             Insulation cost varies more than most homeowners expect — not just by material, but by
             your target R-value, home size, how accessible the space is, and whether old
             insulation needs to come out first. This guide breaks down real cost ranges by
-            material and by project, plus the ROI, the federal tax credit, and what actually moves
-            your quote up or down.
+            material and by project, plus the ROI and what actually moves your quote up or down.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             It&apos;s worth setting expectations before any numbers: two homes of the same square
@@ -272,20 +271,13 @@ export default function InsulationCostAndRoiPage() {
             <div className="h-full rounded-2xl border border-border bg-card p-8">
               <Percent className="h-8 w-8 text-primary" />
               <h2 className="mt-4 font-heading text-2xl sm:text-3xl font-semibold text-foreground">
-                Federal Tax Credit & Rebates
+                The Federal Tax Credit Has Ended
               </h2>
               <p className="mt-4 text-muted-foreground leading-relaxed">
-                The federal Energy Efficient Home Improvement Credit (Section 25C) has generally
-                allowed homeowners to claim a percentage of the cost of qualifying insulation
-                materials, subject to an annual cap that applies across several efficiency
-                categories combined.
+                The federal Energy Efficient Home Improvement Credit (Section 25C) let homeowners claim a percentage of the cost of qualifying insulation materials. It has ended and does not apply to property placed in service after December 31, 2025.
               </p>
               <p className="mt-4 text-muted-foreground leading-relaxed">
-                Program details, percentages, and caps can change from year to year, and separate
-                utility or state-level rebates are sometimes available on top of the federal
-                credit. Check ENERGY STAR&apos;s current federal tax credit page and your local
-                utility&apos;s rebate programs for exact, up-to-date figures, and confirm eligibility
-                with a tax professional before you rely on a specific dollar amount.
+                Separate utility or state-level rebates are sometimes available. Check your local utility&apos;s rebate programs for up-to-date figures. For work completed by the end of 2025, ask your tax adviser.
               </p>
             </div>
           </FadeIn>

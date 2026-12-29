@@ -388,7 +388,7 @@ export default function UnderstandingRValuePage() {
                 Insulation Cost & ROI
               </p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Real cost ranges and the federal tax credit.
+                Real cost ranges by material and project.
               </p>
             </Link>
           </div>

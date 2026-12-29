@@ -38,7 +38,7 @@ const PILLARS = [
   {
     icon: DollarSign,
     title: "Insulation Cost & ROI",
-    description: "Real cost ranges by material and project — plus the federal tax credit.",
+    description: "Real cost ranges by material and project.",
     href: "/insulation-cost-and-roi",
   },
   {
