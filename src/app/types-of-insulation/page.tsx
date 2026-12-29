@@ -447,11 +447,11 @@ export default function TypesOfInsulationPage() {
           </div>
           <div className="mt-8 text-center">
             <p className="text-foreground font-medium">
-              This is exactly why vetted, insured installation matters.
+              This is exactly why it matters who installs it.
             </p>
             <div className="mt-5">
               <Button href="/get-matched" size="lg" icon={ArrowRight}>
-                Get Matched with a Vetted, Insured Contractor
+                Get Matched with an Independent Contractor
               </Button>
             </div>
           </div>
@@ -589,12 +589,12 @@ export default function TypesOfInsulationPage() {
             Not Sure Which Material Is Right for Your Home?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            A vetted, insured local contractor can assess your space and recommend the right
+            A local contractor can assess your space and recommend the right
             material for your climate, budget, and goals — no pressure, no obligation.
           </p>
           <div className="mt-8">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Contractor
+              Get Matched with an Independent Contractor
             </Button>
           </div>
         </FadeIn>

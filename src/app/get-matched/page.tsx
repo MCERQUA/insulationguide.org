@@ -8,15 +8,15 @@ import { LeadForm } from "@/components/forms/LeadForm";
 import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Get Matched with a Vetted, Insured Insulation Contractor",
+  title: "Get Matched with an Independent Insulation Contractor",
   description:
-    "Skip the guesswork. Get matched with a vetted, insured insulation contractor near you — free, no obligation, backed by Contractors Choice Agency.",
+    "Skip the guesswork. Get matched with an independent insulation contractor near you — free, no obligation, backed by Contractors Choice Agency.",
   alternates: { canonical: "/get-matched" },
 };
 
 const STEPS = [
   { title: "Tell Us About Your Project", description: "Attic, wall, crawl space, or whole-house — and which material you're leaning toward, if any." },
-  { title: "We Match You", description: "We connect you with a vetted, insured insulation contractor in your area." },
+  { title: "We Match You", description: "We connect you with an independent insulation contractor in your area." },
   { title: "Get Your Quote", description: "The contractor assesses the job and gives you a real number. No pressure, no obligation." },
 ];
 
@@ -62,11 +62,11 @@ export default function GetMatchedPage() {
             <ShieldCheck className="h-4 w-4 text-accent" /> Free. No obligation.
           </span>
           <h1 className="mt-6 font-heading text-4xl sm:text-5xl font-semibold text-charcoal-foreground">
-            Get Matched with a Vetted, Insured Insulation Contractor
+            Get Matched with an Independent Insulation Contractor
           </h1>
           <p className="mt-5 text-charcoal-foreground/80 leading-relaxed">
-            Skip the guesswork. Tell us about your project and we&apos;ll connect you with a
-            licensed, insured contractor from CCA&apos;s network.
+            Skip the guesswork. Tell us about your project and we&apos;ll connect you with an
+            independent contractor from CCA&apos;s network.
           </p>
         </FadeIn>
       </Section>
@@ -97,20 +97,18 @@ export default function GetMatchedPage() {
       <Section band="base">
         <FadeIn className="mx-auto max-w-3xl">
           <h2 className="font-heading text-2xl font-semibold text-foreground text-center">
-            What &quot;Vetted and Insured&quot; Actually Means
+            What &quot;Independent Contractor&quot; Means
           </h2>
           <p className="mt-4 text-muted-foreground leading-relaxed text-center">
-            Every contractor in CCA&apos;s network is checked for proper licensing and insurance
-            coverage before joining — not a vague badge, a real verification step. As an
-            insurance agency, contractor coverage is something we&apos;re actually positioned to
-            confirm.
+            The contractor runs their own business and does not work for CCA. Before you hire
+            anyone, ask to see their license and proof of insurance.
           </p>
           <ul className="mt-8 inline-flex flex-col gap-2 text-left mx-auto">
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> License verified before you ever hear from them
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> An independent insulation contractor contacts you
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> General liability &amp; workers&apos; comp confirmed
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> Ask to see their license and proof of insurance
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> You still make the final call — no obligation to hire

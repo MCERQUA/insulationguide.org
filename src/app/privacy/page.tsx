@@ -28,7 +28,7 @@ export default function PrivacyPage() {
             <h2 className="font-heading text-xl font-semibold text-foreground">How We Use Your Information</h2>
             <p className="mt-3">
               Information submitted through the Get Matched form is used solely to connect you
-              with a vetted, insured insulation contractor from the Contractors Choice Agency
+              with an independent insulation contractor from the Contractors Choice Agency
               network. Information submitted through the Contact form is used only to respond to
               your message. We do not sell your personal information to third parties.
             </p>

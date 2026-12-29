@@ -106,7 +106,7 @@ export default async function BlogPostPage({
             Ready to talk to someone?
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Get matched with a vetted, insured insulation contractor — free, no obligation.
+            Get matched with an independent insulation contractor — free, no obligation.
           </p>
           <Button href="/get-matched" className="mt-5" icon={ArrowRight}>
             Get Matched

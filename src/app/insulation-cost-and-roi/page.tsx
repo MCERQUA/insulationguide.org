@@ -322,7 +322,7 @@ export default function InsulationCostAndRoiPage() {
           </p>
           <div className="mt-6 text-center">
             <Button href="/get-matched" size="lg" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Contractor
+              Get Matched with an Independent Contractor
             </Button>
           </div>
         </FadeIn>
@@ -393,12 +393,12 @@ export default function InsulationCostAndRoiPage() {
             See What Insulation Actually Costs for Your Home
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a vetted, insured local contractor for a real quote — free, no
+            Get matched with a local contractor for a real quote — free, no
             obligation.
           </p>
           <div className="mt-8">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Contractor
+              Get Matched with an Independent Contractor
             </Button>
           </div>
         </FadeIn>

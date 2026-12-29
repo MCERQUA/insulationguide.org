@@ -3,7 +3,7 @@ export const SITE_NAME = "InsulationGuide";
 export const SITE_URL = "https://insulationguide.org";
 
 export const OPERATOR_NAME = "Contractors Choice Agency";
-export const PRIMARY_CTA_LABEL = "Get Matched with a Vetted, Insured Insulation Contractor";
+export const PRIMARY_CTA_LABEL = "Get Matched with an Independent Insulation Contractor";
 
 export const NAV_LINKS = [
   { label: "Types of Insulation", href: "/types-of-insulation" },

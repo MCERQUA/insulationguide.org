@@ -94,7 +94,7 @@ export default function HomePage() {
                 variant="outline"
                 className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
               >
-                Get Matched with a Vetted Contractor
+                Get Matched with an Independent Contractor
               </Button>
             </div>
           </FadeIn>
@@ -137,8 +137,7 @@ export default function HomePage() {
               <Link href="/get-matched" className="text-primary font-medium hover:underline">
                 Get Matched
               </Link>{" "}
-              service worth using — every contractor is checked for licensing and insurance
-              before joining CCA&apos;s network.
+              service worth using — it is free, and you are never obligated to hire anyone.
             </p>
           </FadeIn>
           <FadeIn delay={0.1} className="relative aspect-[4/3] overflow-hidden rounded-xl">
@@ -187,7 +186,7 @@ export default function HomePage() {
             Ready to Talk to Someone?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a vetted, insured insulation contractor near you — free, no
+            Get matched with an independent insulation contractor near you — free, no
             obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">

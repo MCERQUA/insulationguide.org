@@ -357,12 +357,12 @@ export default function DiyVsProfessionalPage() {
         </FadeIn>
         <FadeIn className="mt-8 text-center">
           <p className="text-foreground font-medium">
-            If your project checked any of those boxes, get matched with a vetted, insured
+            If your project checked any of those boxes, get matched with an independent
             insulation contractor near you.
           </p>
           <div className="mt-6">
             <Button href="/get-matched" size="lg" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Contractor
+              Get Matched with an Independent Contractor
             </Button>
           </div>
         </FadeIn>
@@ -387,8 +387,8 @@ export default function DiyVsProfessionalPage() {
               <p className="mt-3 text-muted-foreground leading-relaxed">
                 Hiring a professional isn&apos;t an admission that a project is too hard for
                 you — it&apos;s a reasonable choice for the jobs where the equipment, chemical
-                handling, or moisture-management expertise genuinely changes the outcome. A vetted,
-                insured installer brings the experience to get those higher-risk jobs right the
+                handling, or moisture-management expertise genuinely changes the outcome. A
+                professional installer brings the experience to get those higher-risk jobs right the
                 first time.
               </p>
             </div>

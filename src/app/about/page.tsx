@@ -73,9 +73,9 @@ export default function AboutPage() {
             </FadeIn>
             <FadeIn delay={0.1} className="text-center">
               <ShieldCheck className="mx-auto h-9 w-9 text-primary" />
-              <h3 className="mt-3 font-heading font-semibold text-foreground">Verified, Not Just Claimed</h3>
+              <h3 className="mt-3 font-heading font-semibold text-foreground">Independent Contractors</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                CCA earns by connecting homeowners with vetted, insured contractors — a business
+                CCA earns by connecting homeowners with independent contractors — a business
                 model that rewards honesty, not upselling.
               </p>
             </FadeIn>

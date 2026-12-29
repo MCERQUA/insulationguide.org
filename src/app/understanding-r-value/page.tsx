@@ -402,12 +402,12 @@ export default function UnderstandingRValuePage() {
             Not Sure What R-Value Your Home Currently Has?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            A vetted local installer can assess your current insulation and tell you exactly what
+            A local installer can assess your current insulation and tell you exactly what
             it would take to reach the recommended level for your climate zone.
           </p>
           <div className="mt-8">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Contractor
+              Get Matched with an Independent Contractor
             </Button>
           </div>
         </FadeIn>

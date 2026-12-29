@@ -55,7 +55,7 @@ export function LeadForm({ className }: { className?: string }) {
           You&apos;re all set.
         </h3>
         <p className="mt-2 text-sm text-muted-foreground">
-          We&apos;ll match you with a vetted, insured insulation contractor and reach out
+          We&apos;ll match you with an independent insulation contractor and reach out
           shortly. No spam, no obligation.
         </p>
       </div>
@@ -156,7 +156,7 @@ export function LeadForm({ className }: { className?: string }) {
         className="mt-6 inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-md bg-primary px-7 py-4 text-base font-semibold text-primary-foreground shadow-sm hover:bg-primaryDark transition-all hover:-translate-y-0.5 cursor-pointer disabled:opacity-70"
       >
         {status === "submitting" && <Loader2 className="h-4 w-4 animate-spin" />}
-        Get Matched with a Vetted Contractor
+        Get Matched with an Independent Contractor
       </button>
       {status === "error" && (
         <p className="mt-3 text-sm text-destructive">

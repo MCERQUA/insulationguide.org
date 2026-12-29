@@ -31,8 +31,7 @@ export default function TermsPage() {
             <p className="mt-3">
               Submitting the Get Matched form does not guarantee you will be connected with a
               contractor, and does not obligate you to hire any contractor we introduce you to.
-              Contractors Choice Agency reviews license and insurance documentation for
-              contractors in its network but is not a party to, and is not liable for, any
+              Contractors Choice Agency is not a party to, and is not liable for, any
               agreement you enter into with a contractor.
             </p>
           </div>
